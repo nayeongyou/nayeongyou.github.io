@@ -1,5 +1,5 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="en" data-build="20261228173537">
 <head>
 <meta charset="utf-8">
 <title>Nayeong You | Thin-Film Process Engineering</title>
@@ -9,6 +9,7 @@
 <meta property="og:description" content="M.S. candidate in thin-film process engineering. Results in PEALD, sputtering and RTA, research projects, conference presentations and resume.">
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%232342cf'/%3E%3Cpath d='M9 23V9l14 14V9' fill='none' stroke='%23f0b93a' stroke-width='3.500'/%3E%3C/svg%3E">
 <meta name="viewport" content="width=device-width,initial-scale=1">
+<meta http-equiv="Cache-Control" content="no-cache, must-revalidate">
 <link href="https://fonts.googleapis.com/css2?family=Red+Hat+Display:wght@600..900&family=Red+Hat+Text:wght@400..700&display=swap" rel="stylesheet">
 <style>
 :root{color-scheme:light dark;--bg:light-dark(#fff,#0d1230);--ink:light-dark(#12173a,#eef0ff);--soft:light-dark(#4a5075,#b4bae0);--blue:light-dark(#2342cf,#2a3fae);--link:light-dark(#2342cf,#a9b8ff);--tint:light-dark(#e6ebff,#182052);--gold:#f0b93a;--line:light-dark(#cfd5ef,#343d78)}
@@ -128,7 +129,7 @@ b{font-weight:700}
   <h2>Hands-on experience in <em>thin‑film deposition</em></h2>
   <p class="lead">I operate <b>PEALD</b> and <b>sputtering</b> tools, develop recipes and keep processes reproducible. When results drift, I review the <b>process history</b> first, then adjust the recipe or the equipment.</p>
   <div class="does">
-    <div class="card"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 7h10M18 7h2M4 17h2M10 17h10"/><circle cx="16" cy="7" r="2"/><circle cx="8" cy="17" r="2"/></svg><h3>Recipe development</h3><p>Balanced <b>sheet resistance, roughness and tool stability</b> when re-establishing a TiN sputtering recipe.</p></div>
+    <div class="card"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 7h10M18 7h2M4 17h2M10 17h10"/><circle cx="16" cy="7" r="2"/><circle cx="8" cy="17" r="2"/></svg><h3>Recipe optimization</h3><p>Balanced <b>sheet resistance, roughness and tool stability</b> to optimize a TiN sputtering recipe.</p></div>
     <div class="card"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="6.5"/><path d="M16 16l5 5M8 11h6M11 8v6"/></svg><h3>Root cause analysis</h3><p>Compared <b>tool logs, process history and measurements</b> to isolate process and equipment faults.</p></div>
     <div class="card"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 8h13l-3-3M20 16H7l3 3"/></svg><h3>Tool matching and recovery</h3><p>Worked with vendors to <b>match two RTA systems</b> and <b>restore sputter vacuum</b>.</p></div>
     <div class="card"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 5h16v11H11l-5 4v-4H4zM8 9h8M8 12h5"/></svg><h3>Technical training and communication</h3><p>Trained <b>equipment users</b>, presented results <b>in English</b> and coordinated <b>technical requirements</b> with vendors.</p></div>
@@ -201,7 +202,7 @@ b{font-weight:700}
   </article>
   <article class="case">
     <div><h3>Reduced TiN sheet resistance by 91%</h3>
-    <p>Lowered <b>RF power</b> and adjusted <b>process pressure</b>. This also eliminated the <b>target bonding failures</b> that had caused <b>tool downtime</b> about every three months.</p></div>
+    <p>Lowered <b>RF power</b> and optimized <b>process pressure</b>. This also eliminated the <b>target bonding failures</b> that had caused <b>tool downtime</b> about every three months.</p></div>
     <div class="bars"><p class="cap">TiN sheet resistance (lower is better)</p><div class="bar"><span><b>528</b>Ω/sq <span class="soft">(before)</span></span><i style="width:100%"></i></div><div class="bar now"><span><b>49</b>Ω/sq <span class="soft">(after)</span></span><i style="width:9.3%"></i></div></div>
   </article>
   <article class="case">
@@ -447,6 +448,20 @@ footer .place{margin-top:24px}
     setTimeout(() => { label.textContent = 'Copy email'; }, 2500);
   });
 }
+</script>
+<script id="swr-check">
+(async () => {
+  try {
+    const nav = performance.getEntriesByType('navigation')[0];
+    if (nav && nav.type === 'reload') return;
+    const r = await fetch(location.pathname, { cache: 'no-store' });
+    if (!r.ok) return;
+    const live = await r.text();
+    const m = live.match(/data-build="([^"]+)"/);
+    const here = document.documentElement.getAttribute('data-build');
+    if (m && here && m[1] !== here) location.reload();
+  } catch {}
+})();
 </script>
 </body>
 </html>
