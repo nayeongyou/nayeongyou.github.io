@@ -56,7 +56,7 @@ b{font-weight:700}
 @media(max-width:1060px){.top b{display:none}.top nav{flex:1;gap:15px}.top nav a{font-size:17px}.top div{gap:16px}}
 </style>
 <div class="top" id="top"><div><b>Nayeong You</b>
-  <nav aria-label="Sections"><a href="#about">About</a><a href="#work">Results</a><a href="#skills">Skills</a><a href="#projects">Projects</a><a href="#experience">Experience</a><a href="#talks">Publications</a><a href="#education">Education</a></nav>
+  <nav aria-label="Sections"><a href="#about">About</a><a href="#education">Education</a><a href="#work">Results</a><a href="#skills">Skills</a><a href="#projects">Projects</a><a href="#experience">Experience</a><a href="#talks">Publications</a></nav>
   <a class="cta" href="#contact">Contact</a></div></div>
 <style>
 .hero{background:var(--blue);color:#fff;position:relative;overflow:hidden;padding-inline:max(5vw,20px)}
@@ -122,7 +122,7 @@ b{font-weight:700}
 .card h3+p,.card p+p{margin-top:8px}
 @media(max-width:760px){.does{grid-template-columns:minmax(0,1fr)}}
 </style>
-<style>#work,#projects,#talks{background:var(--tint)}</style>
+<style>#education,#skills,#experience{background:var(--tint)}</style>
 <section class="band" id="about"><div class="in">
   <p class="label">About me</p>
   <h2>Hands-on experience in thin-film deposition</h2>
@@ -133,6 +133,44 @@ b{font-weight:700}
     <div class="card"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 8h13l-3-3M20 16H7l3 3"/></svg><h3>Tool matching and recovery</h3><p>Worked with vendors to <b>match two RTA systems</b> and <b>restore sputter vacuum</b>.</p></div>
     <div class="card"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 5h16v11H11l-5 4v-4H4zM8 9h8M8 12h5"/></svg><h3>Technical training and communication</h3><p>Trained <b>equipment users</b>, presented results <b>in English</b> and coordinated <b>technical requirements</b> with vendors.</p></div>
   </div>
+</div></section>
+<style>
+.edu{display:grid;grid-template-columns:auto minmax(0,1fr);gap:0 24px}
+.edu+.edu{margin-top:16px}
+.ico{width:56px;height:56px;padding:11px;border-radius:10px;background:var(--blue);fill:none;stroke:#fff;stroke-width:1.7;stroke-linecap:round;stroke-linejoin:round}
+.row{display:flex;flex-wrap:wrap;gap:8px 20px;justify-content:space-between;align-items:center}
+.row time{background:var(--tint);border-radius:5px;padding:4px 12px;font-size:17px;font-weight:600;white-space:nowrap}
+.major{display:flex;gap:12px;align-items:baseline;margin-top:12px!important;font-weight:600}
+.major span{flex:none;background:var(--blue);color:#fff;border-radius:99px;padding:2px 14px;font-size:17px}
+.badges{list-style:none;margin:16px 0 0;padding:0;display:flex;flex-wrap:wrap;gap:8px}
+.badges li{display:flex;gap:10px;align-items:center;border:2px solid var(--line);border-radius:8px;padding:6px 14px;font-size:18px;font-weight:600;line-height:1.35}
+.badges svg{width:22px;height:22px;flex:none;fill:none;stroke:var(--link);stroke-width:1.9;stroke-linejoin:round}
+.rel{display:flex;align-items:center;gap:16px;margin-top:26px!important;font-size:18px;font-weight:600;color:var(--soft);max-width:none}
+.rel::after{content:"";flex:1;height:2px;background:var(--line)}
+.courses{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px;margin-top:14px}
+.courses>div{background:var(--tint);border-radius:8px;padding:16px 20px}
+.courses h4{margin:0;font-size:19px;font-weight:700;color:var(--link)}
+.courses ul{margin:8px 0 0;padding-left:20px;font-size:18px;line-height:1.4}
+.courses li{margin-top:5px}
+@media(max-width:700px){.edu,.courses{grid-template-columns:minmax(0,1fr)}.ico{margin-bottom:16px}}
+</style>
+<section class="band" id="education"><div class="in">
+  <p class="label">Education</p>
+  <h2>Academic background</h2>
+    <article class="card edu"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M2 9l10-5 10 5-10 5zM6 11.5V17c3 2.5 9 2.5 12 0v-5.5"/></svg><div>
+      <div class="row"><h3>Tech University of Korea</h3><time>Mar 2025 – Feb 2027 (expected)</time></div>
+      <p class="major"><span>M.S.</span>IT Semiconductor Convergence Engineering</p>
+      <ul class="badges"><li>GPA 4.50/4.50</li><li><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="9" r="5.5"/><path d="M8.5 13.5L7 21l5-2.5L17 21l-1.5-7.5"/></svg><span>Excellence Award, 2026 Advanced Materials Academic Competition (Dec 2026)</span></li></ul>
+      <p class="rel">Relevant coursework</p>
+      <div class="courses"><div><h4>Devices and process</h4><ul><li>Integrated Circuit Process</li><li>Advanced Semiconductor Devices I</li><li>Semiconductor Plasma Seminar</li></ul></div><div><h4>Projects and industry</h4><ul><li>Capstone Design</li><li>Industry Collaboration Project</li><li>Introduction to Intellectual Property</li></ul></div></div>
+    </div></article>
+    <article class="card edu"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M2 9l10-5 10 5-10 5zM6 11.5V17c3 2.5 9 2.5 12 0v-5.5"/></svg><div>
+      <div class="row"><h3>Tech University of Korea</h3><time>Mar 2020 – Feb 2025</time></div>
+      <p class="major"><span>B.S.</span>Advanced Materials Engineering</p>
+      <ul class="badges"><li>GPA 4.04/4.50</li><li>Minor in Semiconductor Materials</li></ul>
+      <p class="rel">Relevant coursework</p>
+      <div class="courses"><div><h4>Semiconductor process</h4><ul><li>Semiconductor Manufacturing Process</li><li>Plasma Engineering</li><li>Semiconductor Packaging Engineering</li></ul></div><div><h4>Thin films and materials</h4><ul><li>Thin Film Materials Engineering</li><li>Electronic Materials Processing</li><li>Semiconductor and Electronic Ceramics</li></ul></div><div><h4>Devices</h4><ul><li>Semiconductor Device Engineering</li><li>Electronic Device Materials</li><li>Semiconductor Nanomaterials</li></ul></div><div><h4>Electronics and design</h4><ul><li>Introduction to Electrical and Electronic Engineering</li><li>PCB Engineering and Practice</li><li>Capstone Design I and II</li></ul></div></div>
+    </div></article>
 </div></section>
 
 <style>
@@ -258,7 +296,7 @@ b{font-weight:700}
 .time{list-style:none;margin:0;padding:0 0 0 34px;position:relative;display:grid;gap:16px}
 .time::before{content:"";position:absolute;left:8px;top:14px;bottom:14px;width:3px;background:var(--link);opacity:.35}
 .time>li{position:relative;display:grid;grid-template-columns:minmax(0,1fr) auto;gap:4px 20px;align-items:start}
-.time>li::before{content:"";position:absolute;left:-35px;top:34px;width:14px;height:14px;border-radius:50%;background:var(--link);border:4px solid var(--bg);box-sizing:content-box}
+.time>li::before{content:"";position:absolute;left:-35px;top:34px;width:14px;height:14px;border-radius:50%;background:var(--link);border:4px solid var(--tint);box-sizing:content-box}
 .time p{grid-column:1/-1;margin-top:6px!important}
 .time .org{color:var(--link);font-weight:600;margin-top:2px!important}
 .time time{background:var(--tint);border-radius:5px;padding:4px 12px;font-size:17px;font-weight:600;white-space:nowrap}
@@ -319,44 +357,6 @@ b{font-weight:700}
   <ul class="list">
     <li><strong>Filed September 2026</strong><div>Method for Manufacturing Metal Oxide Thin Film, Metal Oxide Thin Film Manufactured Thereby, and Electronic Device Including the Same<span class="soft">Co-inventor. Korean patent application no. <span class="nb">10-2026-0186677</span>.</span></div></li>
   </ul></div>
-</div></section>
-<style>
-.edu{display:grid;grid-template-columns:auto minmax(0,1fr);gap:0 24px}
-.edu+.edu{margin-top:16px}
-.ico{width:56px;height:56px;padding:11px;border-radius:10px;background:var(--blue);fill:none;stroke:#fff;stroke-width:1.7;stroke-linecap:round;stroke-linejoin:round}
-.row{display:flex;flex-wrap:wrap;gap:8px 20px;justify-content:space-between;align-items:center}
-.row time{background:var(--tint);border-radius:5px;padding:4px 12px;font-size:17px;font-weight:600;white-space:nowrap}
-.major{display:flex;gap:12px;align-items:baseline;margin-top:12px!important;font-weight:600}
-.major span{flex:none;background:var(--blue);color:#fff;border-radius:99px;padding:2px 14px;font-size:17px}
-.badges{list-style:none;margin:16px 0 0;padding:0;display:flex;flex-wrap:wrap;gap:8px}
-.badges li{display:flex;gap:10px;align-items:center;border:2px solid var(--line);border-radius:8px;padding:6px 14px;font-size:18px;font-weight:600;line-height:1.35}
-.badges svg{width:22px;height:22px;flex:none;fill:none;stroke:var(--link);stroke-width:1.9;stroke-linejoin:round}
-.rel{display:flex;align-items:center;gap:16px;margin-top:26px!important;font-size:18px;font-weight:600;color:var(--soft);max-width:none}
-.rel::after{content:"";flex:1;height:2px;background:var(--line)}
-.courses{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px;margin-top:14px}
-.courses>div{background:var(--tint);border-radius:8px;padding:16px 20px}
-.courses h4{margin:0;font-size:19px;font-weight:700;color:var(--link)}
-.courses ul{margin:8px 0 0;padding-left:20px;font-size:18px;line-height:1.4}
-.courses li{margin-top:5px}
-@media(max-width:700px){.edu,.courses{grid-template-columns:minmax(0,1fr)}.ico{margin-bottom:16px}}
-</style>
-<section class="band" id="education"><div class="in">
-  <p class="label">Education</p>
-  <h2>Academic background</h2>
-    <article class="card edu"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M2 9l10-5 10 5-10 5zM6 11.5V17c3 2.5 9 2.5 12 0v-5.5"/></svg><div>
-      <div class="row"><h3>Tech University of Korea</h3><time>Mar 2025 – Feb 2027 (expected)</time></div>
-      <p class="major"><span>M.S.</span>IT Semiconductor Convergence Engineering</p>
-      <ul class="badges"><li>GPA 4.50/4.50</li><li><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="9" r="5.5"/><path d="M8.5 13.5L7 21l5-2.5L17 21l-1.5-7.5"/></svg><span>Excellence Award, 2026 Advanced Materials Academic Competition (Dec 2026)</span></li></ul>
-      <p class="rel">Relevant coursework</p>
-      <div class="courses"><div><h4>Devices and process</h4><ul><li>Integrated Circuit Process</li><li>Advanced Semiconductor Devices I</li><li>Semiconductor Plasma Seminar</li></ul></div><div><h4>Projects and industry</h4><ul><li>Capstone Design</li><li>Industry Collaboration Project</li><li>Introduction to Intellectual Property</li></ul></div></div>
-    </div></article>
-    <article class="card edu"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M2 9l10-5 10 5-10 5zM6 11.5V17c3 2.5 9 2.5 12 0v-5.5"/></svg><div>
-      <div class="row"><h3>Tech University of Korea</h3><time>Mar 2020 – Feb 2025</time></div>
-      <p class="major"><span>B.S.</span>Advanced Materials Engineering</p>
-      <ul class="badges"><li>GPA 4.04/4.50</li><li>Minor in Semiconductor Materials</li></ul>
-      <p class="rel">Relevant coursework</p>
-      <div class="courses"><div><h4>Semiconductor process</h4><ul><li>Semiconductor Manufacturing Process</li><li>Plasma Engineering</li><li>Semiconductor Packaging Engineering</li></ul></div><div><h4>Thin films and materials</h4><ul><li>Thin Film Materials Engineering</li><li>Electronic Materials Processing</li><li>Semiconductor and Electronic Ceramics</li></ul></div><div><h4>Devices</h4><ul><li>Semiconductor Device Engineering</li><li>Electronic Device Materials</li><li>Semiconductor Nanomaterials</li></ul></div><div><h4>Electronics and design</h4><ul><li>Introduction to Electrical and Electronic Engineering</li><li>PCB Engineering and Practice</li><li>Capstone Design I and II</li></ul></div></div>
-    </div></article>
 </div></section>
 </main>
 
