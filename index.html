@@ -1,5 +1,5 @@
 <!DOCTYPE html>
-<html lang="en" data-build="20261229103933">
+<html lang="en" data-build="20261229104825">
 <head>
 <meta charset="utf-8">
 <title>Nayeong You | Thin-Film Process Engineering</title>
@@ -189,6 +189,11 @@ b{font-weight:700}
 .case h3{font-size:clamp(24px,2.6vw,30px)}
 .case p{margin-top:12px}
 .bars{display:grid;gap:12px}
+.case>div>.bars{margin-top:24px}
+.case .plot{margin:0;background:#fff;border:2px solid var(--line);border-radius:8px;overflow:hidden}
+.case .plot img{display:block;width:100%;height:auto;padding:10px}
+.case .plot figcaption{background:var(--bg);border-top:2px solid var(--line);padding:12px 16px;font-size:17px;line-height:1.4;color:var(--soft)}
+.case .plot figcaption b{color:var(--ink)}
 .bar{display:grid;gap:4px}
 .bar i{display:block;height:34px;background:light-dark(#aeb9e6,#4a558f);border-radius:3px}
 .bar.now i{background:var(--gold)}
@@ -205,8 +210,9 @@ b{font-weight:700}
   <h2>Process and equipment <em>problems I solved</em></h2>
   <article class="case">
     <div><h3>Recovered ferroelectric polarization</h3>
-    <p>Compared two weeks of <b>PEALD tool logs</b> and traced the polarization loss in hafnium zirconium oxide (HZO) capacitors to the <b>remote plasma source (RPS)</b>.</p></div>
-    <div class="bars"><p class="cap">Remanent polarization (2Pr)</p><div class="bar"><span><b>10</b>μC/cm² <span class="soft">(before)</span></span><i style="width:26%"></i></div><div class="bar now"><span><b>38</b>μC/cm² <span class="soft">(after RPS maintenance)</span></span><i style="width:100%"></i></div></div>
+    <p>Compared two weeks of <b>PEALD tool logs</b> and traced the polarization loss in hafnium zirconium oxide (HZO) capacitors to the <b>remote plasma source (RPS)</b>.</p>
+    <div class="bars"><p class="cap">Remanent polarization (2Pr)</p><div class="bar"><span><b>10</b>μC/cm² <span class="soft">(before)</span></span><i style="width:26%"></i></div><div class="bar now"><span><b>38</b>μC/cm² <span class="soft">(after RPS maintenance)</span></span><i style="width:100%"></i></div></div></div>
+    <figure class="plot"><img src="fig-rps-pv.webp" width="1100" height="833" loading="lazy" alt="Polarization against voltage from −3 to 3 V. The loop measured before maintenance is narrow, with a remanent polarization near 5 microcoulombs per square centimeter. The loop measured after maintenance is wide, near 19."><figcaption><b>Polarization–voltage loops</b> before and after RPS maintenance, measured after wake-up cycling.</figcaption></figure>
   </article>
   <article class="case">
     <div><h3>Reduced TiN sheet resistance by 91%</h3>
