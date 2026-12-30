@@ -1,5 +1,5 @@
 <!DOCTYPE html>
-<html lang="en" data-build="20261230141215">
+<html lang="en" data-build="20261230141401">
 <head>
 <meta charset="utf-8">
 <title>Nayeong You | Thin-Film Process Engineering</title>
@@ -193,8 +193,8 @@ b{font-weight:700}
 .case p{margin-top:12px}
 .bars{display:grid;gap:12px}
 .case>div>.bars{margin-top:24px}
-.case .plot{margin:0;background:#fff;border:2px solid var(--line);border-radius:8px;overflow:hidden;width:100%;max-width:400px;justify-self:center}
-.case .plot img{display:block;width:100%;height:auto;padding:10px}
+.case .plot{margin:0;background:#fff;border:2px solid var(--line);border-radius:8px;overflow:hidden;width:100%;max-width:540px;justify-self:center}
+.case .plot img{display:block;width:auto;max-width:100%;height:auto;max-height:340px;margin:0 auto;padding:16px 24px}
 .case .plot.photo img{padding:0}
 .case .thumb{display:flex;align-items:center;gap:14px;margin:20px 0 0}
 .case .thumb img{width:84px;height:auto;flex:none}
@@ -222,7 +222,7 @@ b{font-weight:700}
     <div><h3>Recovered ferroelectric polarization</h3>
     <p>Compared two weeks of <b>PEALD tool logs</b> and traced the polarization loss in hafnium zirconium oxide (HZO) capacitors to the <b>remote plasma source (RPS)</b>.</p>
     <div class="bars"><p class="cap">Remanent polarization (2Pr)</p><div class="bar"><span><b>10</b>μC/cm² <span class="soft">(before)</span></span><i style="width:26%"></i></div><div class="bar now"><span><b>38</b>μC/cm² <span class="soft">(after RPS maintenance)</span></span><i style="width:100%"></i></div></div></div>
-    <figure class="plot"><img src="fig-rps-pv.webp" width="1100" height="833" loading="lazy" alt="Polarization against voltage from −3 to 3 V. The loop measured before maintenance is narrow, with a remanent polarization near 5 microcoulombs per square centimeter. The loop measured after maintenance is wide, near 19."><figcaption><b>Polarization–voltage loops</b> before and after RPS maintenance, measured after wake-up cycling.</figcaption></figure>
+    <figure class="plot"><img src="fig-rps-pv.webp" width="1100" height="833" loading="lazy" alt="Polarization against voltage from −3 to 3 V. The loop measured before maintenance is narrow, with a remanent polarization near 5 microcoulombs per square centimeter. The loop measured after maintenance is wide, near 19."><figcaption><b>Polarization–voltage loops</b> before and after RPS maintenance, measured after <span class="nb">wake-up</span> cycling.</figcaption></figure>
   </article>
   <article class="case">
     <div><h3>Reduced TiN sheet resistance by 91%</h3>
@@ -242,14 +242,10 @@ b{font-weight:700}
   </article>
   <h3 class="sub">Metrology and data analysis</h3>
   <div class="does">
-    <div class="card"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="8.5"/><path d="M8.500 8.500l7 7M15.500 8.500l-7 7"/></svg><h3>Caught a wafer delivery error</h3><p>Noticed an unusual wafer color, confirmed by <b>ellipsometry</b> that the <b>SiO₂ layer</b> was missing and kept the wafers out of processing.</p></div>
     <div class="card"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20V4M4 20h16M7 16l11-10"/></svg><h3>Corrected ultrathin film growth</h3><p>Detected abnormal growth in <b>1–3 nm Al₂O₃</b> films from the <b>refractive index</b> and thickness, then restored a <b>linear relationship</b> between thickness and ALD cycles.</p></div>
-    <div class="card"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12.500l4.500 4.500L19 7"/></svg><h3>Ruled out measurement error first</h3><p>Checked out-of-range TiN <b>sheet resistance</b> against a stored <b>reference sample</b> before changing the recipe.</p></div>
     <div class="card"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 17h6V8h6v9h6"/></svg><h3>Set deposition and annealing conditions from film measurements</h3><p>Measured the thickness (Alpha-Step), <b>sheet resistance</b> and <b>surface roughness</b> of Mo electrode and IGZO channel films to set their deposition and annealing conditions. Reached about <b class="k">1.96 Ω/sq</b> for Mo and lowered IGZO RMS roughness from <b class="k">2.325 nm</b> as deposited to <b class="k">0.284 nm</b> after annealing.</p></div>
-    <div class="card"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="10.500" cy="10.500" r="6"/><path d="M15 15l5 5"/></svg><h3>Restored pattern edges through optical inspection</h3><p>When a new photoresist blurred the pattern edges, adjusted the <b>hard-bake conditions</b> and compared <b>edge sharpness and shape</b> under an <b>optical microscope</b> until the patterns were clean.</p></div>
     <div class="card"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 19h18M5 19l3-8 3 8M11 19l3.500-14 3.500 14"/></svg><h3>Quantified crystal phases from GIXRD data</h3><p>Separated overlapping diffraction peaks into <b>monoclinic, orthorhombic and tetragonal</b> components: a 2 nm Al₂O₃ cap cut the monoclinic share from <b class="k">31.0% to 3.1%</b> (annealed without a top electrode). Confirmed the orthorhombic phase locally from <b>HR-TEM FFT</b> patterns.</p></div>
     <div class="card"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 8l8-4 8 4-8 4zM4 12l8 4 8-4M4 16l8 4 8-4"/></svg><h3>Located oxygen defects with XPS depth profiles</h3><p>Fitted <b>Hf 4f and O 1s</b> spectra at each interface. With Al₂O₃ insertion and oxygen plasma treatment, reduced Hf at the bottom interface fell from <b class="k">52.2% to 44.6%</b> and non-lattice oxygen in the film from <b class="k">5.54% to 3.47%</b>.</p></div>
-    <div class="card"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 5h16v14H4zM4 10h16M4 14.500h16M10 5v14"/></svg><h3>Standardized ferroelectric data analysis</h3><p>Built an <b>Excel template</b>, adopted by other lab members, that plots <b>PUND data</b> from the Keithley 4200-SCS and calculates <b>2Pr and coercive field</b>.</p></div>
   </div>
 </div></section>
 <style>
