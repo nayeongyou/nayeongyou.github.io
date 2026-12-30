@@ -1,5 +1,5 @@
 <!DOCTYPE html>
-<html lang="en" data-build="20261230160643">
+<html lang="en" data-build="20261230161427">
 <head>
 <meta charset="utf-8">
 <title>Nayeong You | Thin-Film Process Engineering</title>
@@ -469,6 +469,23 @@ footer .label{color:#fff}
 footer .say{margin:-14px 0 28px;font-size:22px}
 footer .up{color:#fff}
 footer .place{margin-top:24px}
+/* compact layout (2026-12-30): less vertical padding, wider content */
+.top,.hero,.facts,.band{padding-inline:max(3.5vw,20px)}
+.in,.top div,.facts dl{max-width:1320px}
+main .band,footer.band{padding-block:clamp(48px,5.5vw,84px)}
+main h2{font-size:clamp(32px,3.8vw,48px);margin-bottom:clamp(24px,2.8vw,38px);max-width:none}
+main .lead+.does{margin-top:clamp(24px,2.6vw,34px)}
+.does,.three,.grid{gap:20px}
+.edu+.edu,.pubs+.pubs{margin-top:20px}
+.time{gap:18px}
+.case{padding-block:clamp(28px,3vw,40px)}
+.sub{margin-top:clamp(44px,5vw,64px)}
+.sub+.does{margin-top:24px}
+.card{padding:clamp(18px,2vw,26px)}
+.three .card{padding:clamp(18px,1.9vw,24px)}
+.list li{padding-block:18px}
+@media(min-width:1000px){.courses{grid-template-columns:repeat(auto-fit,minmax(220px,1fr))}}
+.time p,.lead{max-width:88ch}
 </style>
 <footer class="band" id="contact"><div class="in">
   <p class="label">Contact</p>
