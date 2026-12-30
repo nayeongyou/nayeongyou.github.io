@@ -1,5 +1,5 @@
 <!DOCTYPE html>
-<html lang="en" data-build="20261230140736">
+<html lang="en" data-build="20261230141215">
 <head>
 <meta charset="utf-8">
 <title>Nayeong You | Thin-Film Process Engineering</title>
@@ -79,9 +79,9 @@ b{font-weight:700}
 .act a+a{background:none;color:#fff;box-shadow:inset 0 0 0 2px #fff}
 .wafer{position:absolute;width:min(760px,68vw);right:max(-20vw,-250px);top:50%;transform:translateY(-50%)}
 .copy{position:relative;z-index:1;padding-block:40px 56px}
-.wafer text{font-family:inherit}
+.wafer text{font-family:inherit}.wafer .pv{filter:drop-shadow(0 1px 5px #1a2a8a8c)}
 @media(max-width:1080px){.wafer{right:-26vw}}
-@media(max-width:640px){.wafer .pv{transform:translate(24px,-236px)}.hero .in{display:block;min-height:0}.wafer{position:relative;display:block;width:118vw;right:auto;left:8vw;top:auto;transform:none;margin-bottom:-62vw}.copy{padding-block:30px 26px}}
+@media(max-width:640px){.wafer .pv{transform:translate(24px,-236px)}.wafer .pv .ld{display:none}.hero .in{display:block;min-height:0}.wafer{position:relative;display:block;width:118vw;right:auto;left:8vw;top:auto;transform:none;margin-bottom:-62vw}.copy{padding-block:30px 26px}}
 </style>
 <header class="hero">
   <div class="in">
@@ -103,7 +103,7 @@ b{font-weight:700}
       <circle cx="300" cy="300" r="284" fill="#dfe5f7"/><circle cx="300" cy="300" r="276" fill="#9aa6d6"/>
       <circle cx="300" cy="300" r="272" fill="url(#film)"/>
       <g clip-path="url(#disc)"><rect width="600" height="600" fill="url(#die)"/><rect width="600" height="600" fill="url(#sheen)"/></g>
-      <path d="M288 585l12-17 12 17z" fill="#2342cf"/><g class="pv" aria-hidden="true"><rect x="234" y="196" width="46" height="38" fill="#fff" fill-opacity=".28" stroke="#fff" stroke-width="3"/><circle cx="257" cy="215" r="4.5" fill="#fff"/><path d="M257 236L214 352" stroke="#fff" stroke-width="2.5" stroke-dasharray="6 6" fill="none"/><rect x="66" y="352" width="236" height="170" rx="14" fill="#101a55" fill-opacity=".84" stroke="#fff" stroke-opacity=".55" stroke-width="2"/><path d="M92 450H278M185 376V508" stroke="#fff" stroke-opacity=".7" stroke-width="2" fill="none"/><path d="M100 494C150 490 196 484 208 450S238 410 270 406C222 410 174 416 162 450S132 490 100 494Z" fill="#ffd06a" fill-opacity=".16" stroke="#ffd06a" stroke-width="4.5" stroke-linejoin="round"/><text x="194" y="390" fill="#fff" font-size="17" font-weight="700">P</text><text x="264" y="470" fill="#fff" font-size="17" font-weight="700">V</text></g>
+      <path d="M288 585l12-17 12 17z" fill="#2342cf"/><g class="pv" aria-hidden="true"><g class="ld"><rect x="234" y="196" width="46" height="38" fill="#fff" fill-opacity=".28" stroke="#fff" stroke-width="3"/><circle cx="257" cy="215" r="4.5" fill="#fff"/><path d="M257 236L236 356" stroke="#fff" stroke-width="2.5" stroke-dasharray="6 6" fill="none"/></g><g transform="translate(30 -8)"><path d="M92 450H278M185 376V508" stroke="#fff" stroke-width="2.5" fill="none"/><path d="M100 494C150 490 196 484 208 450S238 410 270 406C222 410 174 416 162 450S132 490 100 494Z" fill="#fff" fill-opacity=".18" stroke="#fff" stroke-width="5" stroke-linejoin="round"/><text x="194" y="390" fill="#fff" font-size="17" font-weight="700">P</text><text x="264" y="470" fill="#fff" font-size="17" font-weight="700">V</text></g></g>
     </svg>
   </div>
 </header>
@@ -326,7 +326,7 @@ p,li,figcaption{text-wrap:pretty}.chips li{margin:0!important}
         <h4>Thin-film metrology</h4><ul class="chips"><li>Alpha-Step profilometer</li><li>Four-point probe</li><li>AFM</li></ul>
         <h4>Measurement automation</h4><ul class="chips"><li>Python</li><li>Keithley 4200-SCS</li></ul>
         <p class="when">Mar 2025 – Oct 2025<br>With the Electronics and Telecommunications Research Institute (ETRI), South Korea</p></div>
-      <div class="figs sm"><div class="row"><figure style="--ar:1.582;--px:26px"><img src="fig-synapse-device.webp" width="1248" height="789" loading="lazy" alt="Layer diagram of the synaptic transistor: Mo source and drain electrodes and an IGZO channel on aluminum oxide, hafnium oxide and HZO layers over a TiN electrode and a silicon bottom gate, with a top-view inset of the channel layout."><figcaption><b>Device structure.</b> IGZO channel and Mo electrodes on Al₂O₃, HfO₂ and HZO layers. Inset: top view of the 100 μm × 40 μm channel.</figcaption></figure><figure style="--ar:1.292;--px:20px"><img src="fig-ppf2.webp" width="868" height="672" loading="lazy" alt="Plot of paired-pulse facilitation index against pulse interval, falling from 151 percent at 150 milliseconds to 102 percent at 350 milliseconds, with a fitted curve."><figcaption><b>Short-term plasticity.</b> Paired-pulse facilitation (PPF), the gain of the second response over the first, falls from 151% to 102% as the pulse interval increases from 150 to 350 ms.</figcaption></figure><figure style="--ar:2.318;--px:10px"><img src="fig-igzo-afm3.webp" width="1393" height="601" loading="lazy" alt="Two atomic force microscope images of the IGZO channel over a 5 micrometer scan. The as-deposited film is uneven, with an RMS roughness of 2.325 nanometers on a height scale of plus or minus 10 nanometers. The annealed film is uniform, with an RMS roughness of 0.284 nanometers on a height scale of plus or minus 2 nanometers."><figcaption><b>IGZO surface roughness.</b> AFM images of the IGZO channel (a) as deposited and (b) after annealing: RMS roughness falls from 2.325 to 0.284 nm.</figcaption></figure></div></div>
+      <div class="figs sm"><div class="row"><figure style="--ar:1.582;--px:30px"><img src="fig-synapse-device.webp" width="1248" height="789" loading="lazy" alt="Layer diagram of the synaptic transistor: Mo source and drain electrodes and an IGZO channel on aluminum oxide, hafnium oxide and HZO layers over a TiN electrode and a silicon bottom gate, with a top-view inset of the channel layout."><figcaption><b>Device structure.</b> IGZO channel and Mo electrodes on Al₂O₃, HfO₂ and HZO layers. Inset: top view of the 100 μm × 40 μm channel.</figcaption></figure><figure style="--ar:2.318;--px:14px"><img src="fig-igzo-afm3.webp" width="1393" height="601" loading="lazy" alt="Two atomic force microscope images of the IGZO channel over a 5 micrometer scan. The as-deposited film is uneven, with an RMS roughness of 2.325 nanometers on a height scale of plus or minus 10 nanometers. The annealed film is uniform, with an RMS roughness of 0.284 nanometers on a height scale of plus or minus 2 nanometers."><figcaption><b>IGZO surface roughness.</b> AFM images of the IGZO channel (a) as deposited and (b) after annealing: RMS roughness falls from 2.325 to 0.284 nm.</figcaption></figure></div><div class="row"><figure style="--ar:1.95"><a class="sx ph tall" style="aspect-ratio:1.95" href="fig-output.webp" target="_blank" rel="noopener" aria-label="Open the output characteristics figure at full size"><img src="fig-output.webp" width="1768" height="1310" loading="lazy" alt="Output curves of the transistor: drain current against drain voltage from 0 to 15 volts at gate voltages of 4, 8, 10, 12, 14 and 16 volts. Each curve rises and then flattens, and the saturated current grows with gate voltage to just above 50 microamperes at 16 volts."></a><figcaption><b>Output characteristics.</b> Drain current saturates at every gate voltage from 4 to 16 V and exceeds 50 μA at 16 V, showing clear pinch-off and gate control of the IGZO channel.</figcaption></figure><figure style="--ar:1.95"><div class="ph tall" style="aspect-ratio:1.95"><img src="fig-ppf2.webp" width="868" height="672" loading="lazy" alt="Plot of paired-pulse facilitation index against pulse interval, falling from 151 percent at 150 milliseconds to 102 percent at 350 milliseconds, with a fitted curve."></div><figcaption><b>Short-term plasticity.</b> Paired-pulse facilitation (PPF), the gain of the second response over the first, falls from 151% to 102% as the pulse interval increases from 150 to 350 ms.</figcaption></figure></div></div>
     </article>
   </div>
 </div></section>
@@ -429,9 +429,9 @@ main .lead+.does{margin-top:clamp(40px,4.4vw,60px)}
 .figs .row figure img{width:100%;max-width:100%;max-height:none;height:auto;margin:0;padding:14px var(--px,14px)}
 .figs .row a.sx{margin:0}
 .figs .row .ph,.figs .row a.sx.ph{margin:14px;display:flex;align-items:center}
-.figs .row figure .ph img{padding:0}
+.figs .row figure .ph img{padding:0}.figs .row .ph.tall{position:relative}.figs .row figure .ph.tall img{position:absolute;inset:0;width:100%;height:100%;object-fit:contain}
 .figs .row figcaption{flex:1}
-@media(max-width:860px){.figs .row .ph{aspect-ratio:auto!important;justify-content:center}.figs .row{flex-wrap:wrap}.figs .row figure{flex:1 1 300px}.figs .row figure img{width:auto;max-height:300px;margin:0 auto;object-fit:contain}}
+@media(max-width:860px){.figs .row figure .ph.tall img{position:static;height:auto}.figs .row .ph{aspect-ratio:auto!important;justify-content:center}.figs .row{flex-wrap:wrap}.figs .row figure{flex:1 1 300px}.figs .row figure img{width:auto;max-height:300px;margin:0 auto;object-fit:contain}}
 @media(max-width:700px){.figs .row{flex-direction:column;flex-wrap:nowrap}.figs .row figure{flex:none}.figs .row figure img{width:100%;max-height:none}.figs .row figure.strip img{width:640px;max-width:none;flex:none}}
 @media(max-width:700px){.figs .sx{overflow-x:auto}.figs .strip img{width:640px;max-width:none}}
 .figs.sm img{width:auto;max-width:100%;max-height:330px;margin:auto;object-fit:contain}
